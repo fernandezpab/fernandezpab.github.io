@@ -1,16 +1,13 @@
-# main links links
 main:
+  - title: "About"
+    url: /
+  - title: "Research"
+    url: /research/
+  - title: "Publications"
+    url: /publications/
   - title: "Teaching"
-    url: /teaching/    
-    
+    url: /teaching/
+  - title: "Data & Code"
+    url: /data-code/
   - title: "CV"
     url: /cv/
-
-  - title: "Publications"
-    url: /publicaciones/
-    
-    #- title: "Publications"
-  #  url: /publications/    
-
-  #- title: "Blog Posts"
-  #  url: /year-archive/
