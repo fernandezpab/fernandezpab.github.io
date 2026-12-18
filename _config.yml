@@ -10,8 +10,8 @@ locale                   : "en-US"
 title                    : "Pablo Fernandez"
 title_separator          : "-"
 name                     : &name "Pablo Fernandez"
-description              : &description "Master in economics"
-url                      : https://fernandezpab.github.io/ # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+description              : &description "Economist and researcher in applied microeconomics, impact evaluation and public policy"
+url                      : https://fernandezpab.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "fernandezpab/fernandezpab.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
@@ -81,7 +81,7 @@ analytics:
 # Site Author
 author:
   name             : "Pablo Fernandez"
-  avatar           : "4x4.jpg"
+  avatar           :
   bio              : "Economist"
   location         : "Tucuman, Argentina"
   employer         :
@@ -96,7 +96,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "/fernandezpab"
+  github           : "fernandezpab"
   google_plus      :
   keybase          :
   instagram        :

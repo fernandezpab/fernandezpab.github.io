@@ -88,4 +88,3 @@ Bienvenido al espacio de capacitación sobre finanzas, matemática financiera e 
 <br>
 
 ---
-_¿Estás evaluando la viabilidad financiera de un proyecto corporativo o buscas optimizar el rendimiento de tu cartera de inversión? Puedes coordinar una sesión de consultoría personalizada en la pestaña de **[Asesoría](/asesoria/)**._
